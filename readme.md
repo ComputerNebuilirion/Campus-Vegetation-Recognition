@@ -14,3 +14,5 @@ Evaluate on a held-out test set and report accuracy, confusion matrix, and per-c
 
 ### **Task 5: Application**
 Build a simple application that allows the user to upload or select an image and returns the predicted plant class. The application must run locally and include brief instructions on how to launch and use it.
+
+Full dataset & cache file on https://connectpolyu-my.sharepoint.com/:u:/r/personal/24109859d_connect_polyu_hk/Documents/Assignment2_Code_24109859d_LI_Jianxi.7z?csf=1&web=1&e=bc9QKh
