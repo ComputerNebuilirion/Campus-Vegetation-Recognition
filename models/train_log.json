@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-03-10T14:43:19.773331",
+  "random_state": 42,
+  "feature_extraction": {
+    "image_size": [
+      128,
+      128
+    ],
+    "hog": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        8,
+        8
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ]
+    },
+    "color_histograms": [
+      "rgb_32bins",
+      "hsv_h_32bins"
+    ],
+    "lbp": {
+      "points": 8,
+      "radius": 1
+    }
+  },
+  "model": "LightGBM",
+  "hyperparameter_search": {
+    "method": "validation_set_grid_search",
+    "param_grid": {
+      "n_estimators": [
+        100,
+        200,
+        300
+      ],
+      "learning_rate": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "max_depth": [
+        4,
+        6,
+        8
+      ]
+    },
+    "best_params": {
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "max_depth": 4
+    }
+  },
+  "performance": {
+    "val_accuracy": 0.8189655172413793
+  }
+}
